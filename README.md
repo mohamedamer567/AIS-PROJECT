@@ -19,3 +19,12 @@ Students often struggle to find up-to-date lectures, slides, and summaries scatt
 * Saves time searching for lectures and study resources.
 * Reduces confusion over outdated or duplicate file versions.
 * Supports fairer access to study materials across the whole class.
+
+ ## Team Reflection
+
+Through this project, we learned how to organize teamwork using Issues, branches, commits, and Pull Requests.
+Branches let each of us work without directly changing the main version.
+Peer review helped us check each other's work before merging.
+The easiest step was editing the README.
+The most challenging step was understanding Pull Requests and merge conflicts.
+Overall, we feel more confident collaborating on GitHub.
