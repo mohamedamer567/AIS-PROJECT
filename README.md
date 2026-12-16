@@ -12,6 +12,7 @@ Students often struggle to find up-to-date lectures, slides, and summaries scatt
 ## Target Users
 * Undergraduate university students
 * Teaching assistants and course coordinators
+* University instructors who share course materials
 
 ## Benefits
 * Saves time searching for lectures and study resources.
